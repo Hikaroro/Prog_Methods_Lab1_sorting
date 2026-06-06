@@ -1,0 +1,425 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=9"/>
+<meta name="generator" content="Doxygen 1.9.1"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Лабораторная работа №1. Сортировки: Файл main.cpp</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr style="height: 56px;">
+  <td id="projectalign" style="padding-left: 0.5em;">
+   <div id="projectname">Лабораторная работа №1. Сортировки
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.9.1 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:cf05388f2679ee054f2beb29a391d25f4e673ac3&amp;dn=gpl-2.0.txt GPL-v2 */
+var searchBox = new SearchBox("searchBox", "search",false,'Поиск','.html');
+/* @license-end */
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:cf05388f2679ee054f2beb29a391d25f4e673ac3&amp;dn=gpl-2.0.txt GPL-v2 */
+$(function() {
+  initMenu('',true,false,'search.php','Поиск');
+  $(document).ready(function() { init_search(); });
+});
+/* @license-end */</script>
+<div id="main-nav"></div>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<iframe src="javascript:void(0)" frameborder="0" 
+        name="MSearchResults" id="MSearchResults">
+</iframe>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#func-members">Функции</a>  </div>
+  <div class="headertitle">
+<div class="title">Файл main.cpp</div>  </div>
+</div><!--header-->
+<div class="contents">
+
+<p>Программа для сравнения алгоритмов сортировки на данных о спортсменах  
+<a href="#details">Подробнее...</a></p>
+<div class="textblock"><code>#include &quot;athlete_obg.h&quot;</code><br />
+<code>#include &lt;fstream&gt;</code><br />
+<code>#include &lt;algorithm&gt;</code><br />
+<code>#include &lt;chrono&gt;</code><br />
+</div>
+<p><a href="main_8cpp_source.html">См. исходные тексты.</a></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="func-members"></a>
+Функции</h2></td></tr>
+<tr class="memitem:ab2871c6e58c404a7e8bc55dd148e47a3"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="main_8cpp.html#ab2871c6e58c404a7e8bc55dd148e47a3">compcout</a> (<a class="el" href="classathlete__obg.html">athlete_obg</a> &amp;athl1, <a class="el" href="classathlete__obg.html">athlete_obg</a> &amp;athl2)</td></tr>
+<tr class="memdesc:ab2871c6e58c404a7e8bc55dd148e47a3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Функция для демонстрации операторов сравнения  <a href="main_8cpp.html#ab2871c6e58c404a7e8bc55dd148e47a3">Подробнее...</a><br /></td></tr>
+<tr class="separator:ab2871c6e58c404a7e8bc55dd148e47a3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a226054f51cc5f3d267b52691e035a4ec"><td class="memTemplParams" colspan="2">template&lt;class T &gt; </td></tr>
+<tr class="memitem:a226054f51cc5f3d267b52691e035a4ec"><td class="memTemplItemLeft" align="right" valign="top">void&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="main_8cpp.html#a226054f51cc5f3d267b52691e035a4ec">insert_sort</a> (T a[], long size)</td></tr>
+<tr class="memdesc:a226054f51cc5f3d267b52691e035a4ec"><td class="mdescLeft">&#160;</td><td class="mdescRight">Сортировка вставками (Insertion Sort)  <a href="main_8cpp.html#a226054f51cc5f3d267b52691e035a4ec">Подробнее...</a><br /></td></tr>
+<tr class="separator:a226054f51cc5f3d267b52691e035a4ec"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a33e3cd96fc151d23edace44b26cba534"><td class="memTemplParams" colspan="2">template&lt;class T &gt; </td></tr>
+<tr class="memitem:a33e3cd96fc151d23edace44b26cba534"><td class="memTemplItemLeft" align="right" valign="top">void&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="main_8cpp.html#a33e3cd96fc151d23edace44b26cba534">down_heap</a> (T a[], long k, long n)</td></tr>
+<tr class="memdesc:a33e3cd96fc151d23edace44b26cba534"><td class="mdescLeft">&#160;</td><td class="mdescRight">Вспомогательная функция для пирамидальной сортировки  <a href="main_8cpp.html#a33e3cd96fc151d23edace44b26cba534">Подробнее...</a><br /></td></tr>
+<tr class="separator:a33e3cd96fc151d23edace44b26cba534"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7bc0cfb88eeeb3f9768631f8e625c4f7"><td class="memTemplParams" colspan="2">template&lt;class T &gt; </td></tr>
+<tr class="memitem:a7bc0cfb88eeeb3f9768631f8e625c4f7"><td class="memTemplItemLeft" align="right" valign="top">void&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="main_8cpp.html#a7bc0cfb88eeeb3f9768631f8e625c4f7">heap_sort</a> (T a[], long size)</td></tr>
+<tr class="memdesc:a7bc0cfb88eeeb3f9768631f8e625c4f7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Пирамидальная сортировка (Heap Sort)  <a href="main_8cpp.html#a7bc0cfb88eeeb3f9768631f8e625c4f7">Подробнее...</a><br /></td></tr>
+<tr class="separator:a7bc0cfb88eeeb3f9768631f8e625c4f7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8dda06be37523964b9295a57cf087074"><td class="memTemplParams" colspan="2">template&lt;class T &gt; </td></tr>
+<tr class="memitem:a8dda06be37523964b9295a57cf087074"><td class="memTemplItemLeft" align="right" valign="top">void&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="main_8cpp.html#a8dda06be37523964b9295a57cf087074">quick_sort</a> (T a[], long N)</td></tr>
+<tr class="memdesc:a8dda06be37523964b9295a57cf087074"><td class="mdescLeft">&#160;</td><td class="mdescRight">Быстрая сортировка (Quick Sort)  <a href="main_8cpp.html#a8dda06be37523964b9295a57cf087074">Подробнее...</a><br /></td></tr>
+<tr class="separator:a8dda06be37523964b9295a57cf087074"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5852bb4bc12eb50375fdba90e3c08177"><td class="memTemplParams" colspan="2">template&lt;class T &gt; </td></tr>
+<tr class="memitem:a5852bb4bc12eb50375fdba90e3c08177"><td class="memTemplItemLeft" align="right" valign="top">bool&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="main_8cpp.html#a5852bb4bc12eb50375fdba90e3c08177">is_sorted</a> (T a[], long size)</td></tr>
+<tr class="memdesc:a5852bb4bc12eb50375fdba90e3c08177"><td class="mdescLeft">&#160;</td><td class="mdescRight">Проверка, отсортирован ли массив  <a href="main_8cpp.html#a5852bb4bc12eb50375fdba90e3c08177">Подробнее...</a><br /></td></tr>
+<tr class="separator:a5852bb4bc12eb50375fdba90e3c08177"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae66f6b31b5ad750f1fe042a706a4e3d4"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="main_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4">main</a> ()</td></tr>
+<tr class="memdesc:ae66f6b31b5ad750f1fe042a706a4e3d4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Главная функция программы  <a href="main_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4">Подробнее...</a><br /></td></tr>
+<tr class="separator:ae66f6b31b5ad750f1fe042a706a4e3d4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">Подробное описание</h2>
+<div class="textblock"><p>Программа для сравнения алгоритмов сортировки на данных о спортсменах </p>
+<p>Реализует и сравнивает три алгоритма сортировки: вставками, пирамидальную и быструю, а также использует стандартную std::sort. Результаты времени выполнения записываются в CSV файл. </p>
+
+<p class="definition">См. определение в файле <a class="el" href="main_8cpp_source.html">main.cpp</a></p>
+</div><h2 class="groupheader">Функции</h2>
+<a id="ab2871c6e58c404a7e8bc55dd148e47a3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab2871c6e58c404a7e8bc55dd148e47a3">&#9670;&nbsp;</a></span>compcout()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void compcout </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classathlete__obg.html">athlete_obg</a> &amp;&#160;</td>
+          <td class="paramname"><em>athl1</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classathlete__obg.html">athlete_obg</a> &amp;&#160;</td>
+          <td class="paramname"><em>athl2</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Функция для демонстрации операторов сравнения </p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">athl1</td><td>Первый спортсмен </td></tr>
+    <tr><td class="paramname">athl2</td><td>Второй спортсмен </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">См. определение в файле <a class="el" href="main_8cpp_source.html">main.cpp</a> строка <a class="el" href="main_8cpp_source.html#l00019">19</a></p>
+
+</div>
+</div>
+<a id="a33e3cd96fc151d23edace44b26cba534"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a33e3cd96fc151d23edace44b26cba534">&#9670;&nbsp;</a></span>down_heap()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;class T &gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname">void down_heap </td>
+          <td>(</td>
+          <td class="paramtype">T&#160;</td>
+          <td class="paramname"><em>a</em>[], </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">long&#160;</td>
+          <td class="paramname"><em>k</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">long&#160;</td>
+          <td class="paramname"><em>n</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Вспомогательная функция для пирамидальной сортировки </p>
+<p>Просеивание элемента вниз для восстановления свойств пирамиды </p><dl class="tparams"><dt>Параметры шаблона</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">T</td><td>Тип элементов </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">a</td><td>Массив </td></tr>
+    <tr><td class="paramname">k</td><td>Индекс корня поддерева для просеивания </td></tr>
+    <tr><td class="paramname">n</td><td>Верхняя граница массива </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">См. определение в файле <a class="el" href="main_8cpp_source.html">main.cpp</a> строка <a class="el" href="main_8cpp_source.html#l00062">62</a></p>
+
+</div>
+</div>
+<a id="a7bc0cfb88eeeb3f9768631f8e625c4f7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7bc0cfb88eeeb3f9768631f8e625c4f7">&#9670;&nbsp;</a></span>heap_sort()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;class T &gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname">void heap_sort </td>
+          <td>(</td>
+          <td class="paramtype">T&#160;</td>
+          <td class="paramname"><em>a</em>[], </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">long&#160;</td>
+          <td class="paramname"><em>size</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Пирамидальная сортировка (Heap Sort) </p>
+<p>Алгоритм сортировки, использующий структуру данных "куча". Сложность: O(n log n) во всех случаях. </p><dl class="tparams"><dt>Параметры шаблона</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">T</td><td>Тип элементов (должен поддерживать оператор &lt;, &gt;) </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">a</td><td>Указатель на массив </td></tr>
+    <tr><td class="paramname">size</td><td>Размер массива </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">См. определение в файле <a class="el" href="main_8cpp_source.html">main.cpp</a> строка <a class="el" href="main_8cpp_source.html#l00089">89</a></p>
+
+</div>
+</div>
+<a id="a226054f51cc5f3d267b52691e035a4ec"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a226054f51cc5f3d267b52691e035a4ec">&#9670;&nbsp;</a></span>insert_sort()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;class T &gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname">void insert_sort </td>
+          <td>(</td>
+          <td class="paramtype">T&#160;</td>
+          <td class="paramname"><em>a</em>[], </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">long&#160;</td>
+          <td class="paramname"><em>size</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Сортировка вставками (Insertion Sort) </p>
+<p>Алгоритм сортировки, который строит отсортированную последовательность путем вставки каждого элемента на правильную позицию. Сложность: O(n²) в худшем случае, O(n) в лучшем. </p><dl class="tparams"><dt>Параметры шаблона</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">T</td><td>Тип элементов массива (должен поддерживать оператор &gt;) </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">a</td><td>Указатель на массив </td></tr>
+    <tr><td class="paramname">size</td><td>Размер массива </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">См. определение в файле <a class="el" href="main_8cpp_source.html">main.cpp</a> строка <a class="el" href="main_8cpp_source.html#l00038">38</a></p>
+
+</div>
+</div>
+<a id="a5852bb4bc12eb50375fdba90e3c08177"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5852bb4bc12eb50375fdba90e3c08177">&#9670;&nbsp;</a></span>is_sorted()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;class T &gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname">bool is_sorted </td>
+          <td>(</td>
+          <td class="paramtype">T&#160;</td>
+          <td class="paramname"><em>a</em>[], </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">long&#160;</td>
+          <td class="paramname"><em>size</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Проверка, отсортирован ли массив </p>
+<dl class="tparams"><dt>Параметры шаблона</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">T</td><td>Тип элементов </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">a</td><td>Указатель на массив </td></tr>
+    <tr><td class="paramname">size</td><td>Размер массива </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>true если массив отсортирован по возрастанию </dd></dl>
+
+<p class="definition">См. определение в файле <a class="el" href="main_8cpp_source.html">main.cpp</a> строка <a class="el" href="main_8cpp_source.html#l00143">143</a></p>
+
+</div>
+</div>
+<a id="ae66f6b31b5ad750f1fe042a706a4e3d4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae66f6b31b5ad750f1fe042a706a4e3d4">&#9670;&nbsp;</a></span>main()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int main </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Главная функция программы </p>
+<p>Выполняет сравнение алгоритмов сортировки на 20 наборах данных (от 100 до 2000 записей). Для каждого размера выполняет сортировку каждым алгоритмом и замеряет время выполнения. </p><dl class="section return"><dt>Возвращает</dt><dd>0 при успешном выполнении </dd></dl>
+
+<p class="definition">См. определение в файле <a class="el" href="main_8cpp_source.html">main.cpp</a> строка <a class="el" href="main_8cpp_source.html#l00159">159</a></p>
+
+</div>
+</div>
+<a id="a8dda06be37523964b9295a57cf087074"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8dda06be37523964b9295a57cf087074">&#9670;&nbsp;</a></span>quick_sort()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;class T &gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname">void quick_sort </td>
+          <td>(</td>
+          <td class="paramtype">T&#160;</td>
+          <td class="paramname"><em>a</em>[], </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">long&#160;</td>
+          <td class="paramname"><em>N</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Быстрая сортировка (Quick Sort) </p>
+<p>Рекурсивный алгоритм сортировки, использующий разделение массива относительно опорного элемента. Сложность: O(n log n) в среднем, O(n²) в худшем случае. </p><dl class="tparams"><dt>Параметры шаблона</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">T</td><td>Тип элементов (должен поддерживать операторы &lt;, &gt;) </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">a</td><td>Указатель на массив </td></tr>
+    <tr><td class="paramname">N</td><td>Размер массива </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">См. определение в файле <a class="el" href="main_8cpp_source.html">main.cpp</a> строка <a class="el" href="main_8cpp_source.html#l00115">115</a></p>
+
+</div>
+</div>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Создано системой&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1
+</small></address>
+</body>
+</html>

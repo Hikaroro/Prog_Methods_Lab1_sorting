@@ -1,0 +1,218 @@
+\hypertarget{main_8cpp}{}\doxysection{Файл main.\+cpp}
+\label{main_8cpp}\index{main.cpp@{main.cpp}}
+
+
+Программа для сравнения алгоритмов сортировки на данных о спортсменах  
+
+
+{\ttfamily \#include \char`\"{}athlete\+\_\+obg.\+h\char`\"{}}\newline
+{\ttfamily \#include $<$fstream$>$}\newline
+{\ttfamily \#include $<$algorithm$>$}\newline
+{\ttfamily \#include $<$chrono$>$}\newline
+\doxysubsection*{Функции}
+\begin{DoxyCompactItemize}
+\item 
+void \mbox{\hyperlink{main_8cpp_ab2871c6e58c404a7e8bc55dd148e47a3}{compcout}} (\mbox{\hyperlink{classathlete__obg}{athlete\+\_\+obg}} \&athl1, \mbox{\hyperlink{classathlete__obg}{athlete\+\_\+obg}} \&athl2)
+\begin{DoxyCompactList}\small\item\em Функция для демонстрации операторов сравнения \end{DoxyCompactList}\item 
+{\footnotesize template$<$class T $>$ }\\void \mbox{\hyperlink{main_8cpp_a226054f51cc5f3d267b52691e035a4ec}{insert\+\_\+sort}} (T a\mbox{[}$\,$\mbox{]}, long size)
+\begin{DoxyCompactList}\small\item\em Сортировка вставками (Insertion Sort) \end{DoxyCompactList}\item 
+{\footnotesize template$<$class T $>$ }\\void \mbox{\hyperlink{main_8cpp_a33e3cd96fc151d23edace44b26cba534}{down\+\_\+heap}} (T a\mbox{[}$\,$\mbox{]}, long k, long n)
+\begin{DoxyCompactList}\small\item\em Вспомогательная функция для пирамидальной сортировки \end{DoxyCompactList}\item 
+{\footnotesize template$<$class T $>$ }\\void \mbox{\hyperlink{main_8cpp_a7bc0cfb88eeeb3f9768631f8e625c4f7}{heap\+\_\+sort}} (T a\mbox{[}$\,$\mbox{]}, long size)
+\begin{DoxyCompactList}\small\item\em Пирамидальная сортировка (Heap Sort) \end{DoxyCompactList}\item 
+{\footnotesize template$<$class T $>$ }\\void \mbox{\hyperlink{main_8cpp_a8dda06be37523964b9295a57cf087074}{quick\+\_\+sort}} (T a\mbox{[}$\,$\mbox{]}, long N)
+\begin{DoxyCompactList}\small\item\em Быстрая сортировка (Quick Sort) \end{DoxyCompactList}\item 
+{\footnotesize template$<$class T $>$ }\\bool \mbox{\hyperlink{main_8cpp_a5852bb4bc12eb50375fdba90e3c08177}{is\+\_\+sorted}} (T a\mbox{[}$\,$\mbox{]}, long size)
+\begin{DoxyCompactList}\small\item\em Проверка, отсортирован ли массив \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{main_8cpp_ae66f6b31b5ad750f1fe042a706a4e3d4}{main}} ()
+\begin{DoxyCompactList}\small\item\em Главная функция программы \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Подробное описание}
+Программа для сравнения алгоритмов сортировки на данных о спортсменах 
+
+Реализует и сравнивает три алгоритма сортировки\+: вставками, пирамидальную и быструю, а также использует стандартную std\+::sort. Результаты времени выполнения записываются в CSV файл. 
+
+См. определение в файле \mbox{\hyperlink{main_8cpp_source}{main.\+cpp}}
+
+
+
+\doxysubsection{Функции}
+\mbox{\Hypertarget{main_8cpp_ab2871c6e58c404a7e8bc55dd148e47a3}\label{main_8cpp_ab2871c6e58c404a7e8bc55dd148e47a3}} 
+\index{main.cpp@{main.cpp}!compcout@{compcout}}
+\index{compcout@{compcout}!main.cpp@{main.cpp}}
+\doxysubsubsection{\texorpdfstring{compcout()}{compcout()}}
+{\footnotesize\ttfamily void compcout (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classathlete__obg}{athlete\+\_\+obg}} \&}]{athl1,  }\item[{\mbox{\hyperlink{classathlete__obg}{athlete\+\_\+obg}} \&}]{athl2 }\end{DoxyParamCaption})}
+
+
+
+Функция для демонстрации операторов сравнения 
+
+
+\begin{DoxyParams}{Аргументы}
+{\em athl1} & Первый спортсмен \\
+\hline
+{\em athl2} & Второй спортсмен \\
+\hline
+\end{DoxyParams}
+
+
+См. определение в файле \mbox{\hyperlink{main_8cpp_source}{main.\+cpp}} строка \mbox{\hyperlink{main_8cpp_source_l00019}{19}}
+
+\mbox{\Hypertarget{main_8cpp_a33e3cd96fc151d23edace44b26cba534}\label{main_8cpp_a33e3cd96fc151d23edace44b26cba534}} 
+\index{main.cpp@{main.cpp}!down\_heap@{down\_heap}}
+\index{down\_heap@{down\_heap}!main.cpp@{main.cpp}}
+\doxysubsubsection{\texorpdfstring{down\_heap()}{down\_heap()}}
+{\footnotesize\ttfamily template$<$class T $>$ \\
+void down\+\_\+heap (\begin{DoxyParamCaption}\item[{T}]{a\mbox{[}$\,$\mbox{]},  }\item[{long}]{k,  }\item[{long}]{n }\end{DoxyParamCaption})}
+
+
+
+Вспомогательная функция для пирамидальной сортировки 
+
+Просеивание элемента вниз для восстановления свойств пирамиды 
+\begin{DoxyTemplParams}{Параметры шаблона}
+{\em T} & Тип элементов \\
+\hline
+\end{DoxyTemplParams}
+
+\begin{DoxyParams}{Аргументы}
+{\em a} & Массив \\
+\hline
+{\em k} & Индекс корня поддерева для просеивания \\
+\hline
+{\em n} & Верхняя граница массива \\
+\hline
+\end{DoxyParams}
+
+
+См. определение в файле \mbox{\hyperlink{main_8cpp_source}{main.\+cpp}} строка \mbox{\hyperlink{main_8cpp_source_l00062}{62}}
+
+\mbox{\Hypertarget{main_8cpp_a7bc0cfb88eeeb3f9768631f8e625c4f7}\label{main_8cpp_a7bc0cfb88eeeb3f9768631f8e625c4f7}} 
+\index{main.cpp@{main.cpp}!heap\_sort@{heap\_sort}}
+\index{heap\_sort@{heap\_sort}!main.cpp@{main.cpp}}
+\doxysubsubsection{\texorpdfstring{heap\_sort()}{heap\_sort()}}
+{\footnotesize\ttfamily template$<$class T $>$ \\
+void heap\+\_\+sort (\begin{DoxyParamCaption}\item[{T}]{a\mbox{[}$\,$\mbox{]},  }\item[{long}]{size }\end{DoxyParamCaption})}
+
+
+
+Пирамидальная сортировка (Heap Sort) 
+
+Алгоритм сортировки, использующий структуру данных \char`\"{}куча\char`\"{}. Сложность\+: O(n log n) во всех случаях. 
+\begin{DoxyTemplParams}{Параметры шаблона}
+{\em T} & Тип элементов (должен поддерживать оператор $<$, $>$) \\
+\hline
+\end{DoxyTemplParams}
+
+\begin{DoxyParams}{Аргументы}
+{\em a} & Указатель на массив \\
+\hline
+{\em size} & Размер массива \\
+\hline
+\end{DoxyParams}
+
+
+См. определение в файле \mbox{\hyperlink{main_8cpp_source}{main.\+cpp}} строка \mbox{\hyperlink{main_8cpp_source_l00089}{89}}
+
+\mbox{\Hypertarget{main_8cpp_a226054f51cc5f3d267b52691e035a4ec}\label{main_8cpp_a226054f51cc5f3d267b52691e035a4ec}} 
+\index{main.cpp@{main.cpp}!insert\_sort@{insert\_sort}}
+\index{insert\_sort@{insert\_sort}!main.cpp@{main.cpp}}
+\doxysubsubsection{\texorpdfstring{insert\_sort()}{insert\_sort()}}
+{\footnotesize\ttfamily template$<$class T $>$ \\
+void insert\+\_\+sort (\begin{DoxyParamCaption}\item[{T}]{a\mbox{[}$\,$\mbox{]},  }\item[{long}]{size }\end{DoxyParamCaption})}
+
+
+
+Сортировка вставками (Insertion Sort) 
+
+Алгоритм сортировки, который строит отсортированную последовательность путем вставки каждого элемента на правильную позицию. Сложность\+: O(n²) в худшем случае, O(n) в лучшем. 
+\begin{DoxyTemplParams}{Параметры шаблона}
+{\em T} & Тип элементов массива (должен поддерживать оператор $>$) \\
+\hline
+\end{DoxyTemplParams}
+
+\begin{DoxyParams}{Аргументы}
+{\em a} & Указатель на массив \\
+\hline
+{\em size} & Размер массива \\
+\hline
+\end{DoxyParams}
+
+
+См. определение в файле \mbox{\hyperlink{main_8cpp_source}{main.\+cpp}} строка \mbox{\hyperlink{main_8cpp_source_l00038}{38}}
+
+\mbox{\Hypertarget{main_8cpp_a5852bb4bc12eb50375fdba90e3c08177}\label{main_8cpp_a5852bb4bc12eb50375fdba90e3c08177}} 
+\index{main.cpp@{main.cpp}!is\_sorted@{is\_sorted}}
+\index{is\_sorted@{is\_sorted}!main.cpp@{main.cpp}}
+\doxysubsubsection{\texorpdfstring{is\_sorted()}{is\_sorted()}}
+{\footnotesize\ttfamily template$<$class T $>$ \\
+bool is\+\_\+sorted (\begin{DoxyParamCaption}\item[{T}]{a\mbox{[}$\,$\mbox{]},  }\item[{long}]{size }\end{DoxyParamCaption})}
+
+
+
+Проверка, отсортирован ли массив 
+
+
+\begin{DoxyTemplParams}{Параметры шаблона}
+{\em T} & Тип элементов \\
+\hline
+\end{DoxyTemplParams}
+
+\begin{DoxyParams}{Аргументы}
+{\em a} & Указатель на массив \\
+\hline
+{\em size} & Размер массива \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Возвращает}
+true если массив отсортирован по возрастанию 
+\end{DoxyReturn}
+
+
+См. определение в файле \mbox{\hyperlink{main_8cpp_source}{main.\+cpp}} строка \mbox{\hyperlink{main_8cpp_source_l00143}{143}}
+
+\mbox{\Hypertarget{main_8cpp_ae66f6b31b5ad750f1fe042a706a4e3d4}\label{main_8cpp_ae66f6b31b5ad750f1fe042a706a4e3d4}} 
+\index{main.cpp@{main.cpp}!main@{main}}
+\index{main@{main}!main.cpp@{main.cpp}}
+\doxysubsubsection{\texorpdfstring{main()}{main()}}
+{\footnotesize\ttfamily int main (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Главная функция программы 
+
+Выполняет сравнение алгоритмов сортировки на 20 наборах данных (от 100 до 2000 записей). Для каждого размера выполняет сортировку каждым алгоритмом и замеряет время выполнения. \begin{DoxyReturn}{Возвращает}
+0 при успешном выполнении 
+\end{DoxyReturn}
+
+
+См. определение в файле \mbox{\hyperlink{main_8cpp_source}{main.\+cpp}} строка \mbox{\hyperlink{main_8cpp_source_l00159}{159}}
+
+\mbox{\Hypertarget{main_8cpp_a8dda06be37523964b9295a57cf087074}\label{main_8cpp_a8dda06be37523964b9295a57cf087074}} 
+\index{main.cpp@{main.cpp}!quick\_sort@{quick\_sort}}
+\index{quick\_sort@{quick\_sort}!main.cpp@{main.cpp}}
+\doxysubsubsection{\texorpdfstring{quick\_sort()}{quick\_sort()}}
+{\footnotesize\ttfamily template$<$class T $>$ \\
+void quick\+\_\+sort (\begin{DoxyParamCaption}\item[{T}]{a\mbox{[}$\,$\mbox{]},  }\item[{long}]{N }\end{DoxyParamCaption})}
+
+
+
+Быстрая сортировка (Quick Sort) 
+
+Рекурсивный алгоритм сортировки, использующий разделение массива относительно опорного элемента. Сложность\+: O(n log n) в среднем, O(n²) в худшем случае. 
+\begin{DoxyTemplParams}{Параметры шаблона}
+{\em T} & Тип элементов (должен поддерживать операторы $<$, $>$) \\
+\hline
+\end{DoxyTemplParams}
+
+\begin{DoxyParams}{Аргументы}
+{\em a} & Указатель на массив \\
+\hline
+{\em N} & Размер массива \\
+\hline
+\end{DoxyParams}
+
+
+См. определение в файле \mbox{\hyperlink{main_8cpp_source}{main.\+cpp}} строка \mbox{\hyperlink{main_8cpp_source_l00115}{115}}
+

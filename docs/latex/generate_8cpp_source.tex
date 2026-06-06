@@ -1,0 +1,156 @@
+\hypertarget{generate_8cpp_source}{}\doxysection{generate.\+cpp}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001 \textcolor{preprocessor}{\#include "{}athlete\_obg.h"{}}}
+\DoxyCodeLine{00002 \textcolor{preprocessor}{\#include <random>}}
+\DoxyCodeLine{00003 \textcolor{preprocessor}{\#include <fstream>}}
+\DoxyCodeLine{00004 }
+\DoxyCodeLine{00005 \textcolor{keywordtype}{int} rand\_int(\textcolor{keywordtype}{int} left, \textcolor{keywordtype}{int} right)}
+\DoxyCodeLine{00006 \{}
+\DoxyCodeLine{00007     \textcolor{keywordtype}{int} x = rand();}
+\DoxyCodeLine{00008     x = x \% (right-\/left) + left;}
+\DoxyCodeLine{00009     \textcolor{keywordflow}{return} x;}
+\DoxyCodeLine{00010 \}}
+\DoxyCodeLine{00011 }
+\DoxyCodeLine{00012 \textcolor{keywordtype}{int} \mbox{\hyperlink{main_8cpp_ae66f6b31b5ad750f1fe042a706a4e3d4}{main}}()}
+\DoxyCodeLine{00013 \{}
+\DoxyCodeLine{00014     std::string names[55] = \{}
+\DoxyCodeLine{00015         \textcolor{stringliteral}{"{}Александр Карелин"{}},}
+\DoxyCodeLine{00016         \textcolor{stringliteral}{"{}Елена Исинбаева"{}},}
+\DoxyCodeLine{00017         \textcolor{stringliteral}{"{}Сергей Бубка"{}},}
+\DoxyCodeLine{00018         \textcolor{stringliteral}{"{}Лариса Латынина"{}},}
+\DoxyCodeLine{00019         \textcolor{stringliteral}{"{}Вячеслав Фетисов"{}},}
+\DoxyCodeLine{00020         \textcolor{stringliteral}{"{}Алина Кабаева"{}},}
+\DoxyCodeLine{00021         \textcolor{stringliteral}{"{}Евгений Плющенко"{}},}
+\DoxyCodeLine{00022         \textcolor{stringliteral}{"{}Александр Овечкин"{}},}
+\DoxyCodeLine{00023         \textcolor{stringliteral}{"{}Мария Шарапова"{}},}
+\DoxyCodeLine{00024         \textcolor{stringliteral}{"{}Павел Дацюк"{}},}
+\DoxyCodeLine{00025         \textcolor{stringliteral}{"{}Светлана Хоркина"{}},}
+\DoxyCodeLine{00026         \textcolor{stringliteral}{"{}Алексей Немов"{}},}
+\DoxyCodeLine{00027         \textcolor{stringliteral}{"{}Владислав Третьяк"{}},}
+\DoxyCodeLine{00028         \textcolor{stringliteral}{"{}Анна Курникова"{}},}
+\DoxyCodeLine{00029         \textcolor{stringliteral}{"{}Николай Валуев"{}},}
+\DoxyCodeLine{00030         \textcolor{stringliteral}{"{}Фёдор Емельяненко"{}},}
+\DoxyCodeLine{00031         \textcolor{stringliteral}{"{}Елена Вяльбе"{}},}
+\DoxyCodeLine{00032         \textcolor{stringliteral}{"{}Михаил Прохоров"{}},}
+\DoxyCodeLine{00033         \textcolor{stringliteral}{"{}Татьяна Навка"{}},}
+\DoxyCodeLine{00034         \textcolor{stringliteral}{"{}Роман Костомаров"{}},}
+\DoxyCodeLine{00035         \textcolor{stringliteral}{"{}Алексей Ягудин"{}},}
+\DoxyCodeLine{00036         \textcolor{stringliteral}{"{}Ирина Роднина"{}},}
+\DoxyCodeLine{00037         \textcolor{stringliteral}{"{}Евгений Кафельников"{}},}
+\DoxyCodeLine{00038         \textcolor{stringliteral}{"{}Марат Сафин"{}},}
+\DoxyCodeLine{00039         \textcolor{stringliteral}{"{}Динара Сафина"{}},}
+\DoxyCodeLine{00040         \textcolor{stringliteral}{"{}Анна Чичерова"{}},}
+\DoxyCodeLine{00041         \textcolor{stringliteral}{"{}Юрий Борзаковский"{}},}
+\DoxyCodeLine{00042         \textcolor{stringliteral}{"{}Сергей Ковалёв"{}},}
+\DoxyCodeLine{00043         \textcolor{stringliteral}{"{}Хабиб Нурмагомедов"{}},}
+\DoxyCodeLine{00044         \textcolor{stringliteral}{"{}Иван Поддубный"{}},}
+\DoxyCodeLine{00045         \textcolor{stringliteral}{"{}Лев Яшин"{}},}
+\DoxyCodeLine{00046         \textcolor{stringliteral}{"{}Анатолий Карпов"{}},}
+\DoxyCodeLine{00047         \textcolor{stringliteral}{"{}Гарри Каспаров"{}},}
+\DoxyCodeLine{00048         \textcolor{stringliteral}{"{}Владимир Крамник"{}},}
+\DoxyCodeLine{00049         \textcolor{stringliteral}{"{}Александр Поветкин"{}},}
+\DoxyCodeLine{00050         \textcolor{stringliteral}{"{}Денис Лебедев"{}},}
+\DoxyCodeLine{00051         \textcolor{stringliteral}{"{}Сергей Устюгов"{}},}
+\DoxyCodeLine{00052         \textcolor{stringliteral}{"{}Александр Большунов"{}},}
+\DoxyCodeLine{00053         \textcolor{stringliteral}{"{}Наталья Непряева"{}},}
+\DoxyCodeLine{00054         \textcolor{stringliteral}{"{}Антон Шипулин"{}},}
+\DoxyCodeLine{00055         \textcolor{stringliteral}{"{}Ольга Зайцева"{}},}
+\DoxyCodeLine{00056         \textcolor{stringliteral}{"{}Светлана Ишмуратова"{}},}
+\DoxyCodeLine{00057         \textcolor{stringliteral}{"{}Альбина Ахатова"{}},}
+\DoxyCodeLine{00058         \textcolor{stringliteral}{"{}Иван Черезов"{}},}
+\DoxyCodeLine{00059         \textcolor{stringliteral}{"{}Максим Вылегжанин"{}},}
+\DoxyCodeLine{00060         \textcolor{stringliteral}{"{}Александр Зубков"{}},}
+\DoxyCodeLine{00061         \textcolor{stringliteral}{"{}Алексей Воевода"{}},}
+\DoxyCodeLine{00062         \textcolor{stringliteral}{"{}Екатерина Гамова"{}},}
+\DoxyCodeLine{00063         \textcolor{stringliteral}{"{}Сергей Тетюхин"{}},}
+\DoxyCodeLine{00064         \textcolor{stringliteral}{"{}Владимир Алекно"{}},}
+\DoxyCodeLine{00065         \textcolor{stringliteral}{"{}Алина Тимощук"{}},}
+\DoxyCodeLine{00066         \textcolor{stringliteral}{"{}Нина Сидоренко"{}},}
+\DoxyCodeLine{00067         \textcolor{stringliteral}{"{}Альвина Мицейкайте"{}},}
+\DoxyCodeLine{00068         \textcolor{stringliteral}{"{}Дарья Иванова"{}},}
+\DoxyCodeLine{00069         \textcolor{stringliteral}{"{}Олег Кашинцев"{}}}
+\DoxyCodeLine{00070     \};}
+\DoxyCodeLine{00071 }
+\DoxyCodeLine{00072     std::string sports[50] = \{}
+\DoxyCodeLine{00073         \textcolor{stringliteral}{"{}Лёгкая атлетика"{}},}
+\DoxyCodeLine{00074         \textcolor{stringliteral}{"{}Плавание"{}},}
+\DoxyCodeLine{00075         \textcolor{stringliteral}{"{}Гимнастика спортивная"{}},}
+\DoxyCodeLine{00076         \textcolor{stringliteral}{"{}Гимнастика художественная"{}},}
+\DoxyCodeLine{00077         \textcolor{stringliteral}{"{}Футбол"{}},}
+\DoxyCodeLine{00078         \textcolor{stringliteral}{"{}Баскетбол"{}},}
+\DoxyCodeLine{00079         \textcolor{stringliteral}{"{}Волейбол"{}},}
+\DoxyCodeLine{00080         \textcolor{stringliteral}{"{}Теннис"{}},}
+\DoxyCodeLine{00081         \textcolor{stringliteral}{"{}Настольный теннис"{}},}
+\DoxyCodeLine{00082         \textcolor{stringliteral}{"{}Бадминтон"{}},}
+\DoxyCodeLine{00083         \textcolor{stringliteral}{"{}Хоккей на траве"{}},}
+\DoxyCodeLine{00084         \textcolor{stringliteral}{"{}Гандбол"{}},}
+\DoxyCodeLine{00085         \textcolor{stringliteral}{"{}Водное поло"{}},}
+\DoxyCodeLine{00086         \textcolor{stringliteral}{"{}Регби"{}},}
+\DoxyCodeLine{00087         \textcolor{stringliteral}{"{}Гольф"{}},}
+\DoxyCodeLine{00088         \textcolor{stringliteral}{"{}Бокс"{}},}
+\DoxyCodeLine{00089         \textcolor{stringliteral}{"{}Борьба вольная"{}},}
+\DoxyCodeLine{00090         \textcolor{stringliteral}{"{}Борьба греко-\/римская"{}},}
+\DoxyCodeLine{00091         \textcolor{stringliteral}{"{}Дзюдо"{}},}
+\DoxyCodeLine{00092         \textcolor{stringliteral}{"{}Тхэквондо"{}},}
+\DoxyCodeLine{00093         \textcolor{stringliteral}{"{}Карате"{}},}
+\DoxyCodeLine{00094         \textcolor{stringliteral}{"{}Фехтование"{}},}
+\DoxyCodeLine{00095         \textcolor{stringliteral}{"{}Стрельба"{}},}
+\DoxyCodeLine{00096         \textcolor{stringliteral}{"{}Стрельба из лука"{}},}
+\DoxyCodeLine{00097         \textcolor{stringliteral}{"{}Тяжёлая атлетика"{}},}
+\DoxyCodeLine{00098         \textcolor{stringliteral}{"{}Пауэрлифтинг"{}},}
+\DoxyCodeLine{00099         \textcolor{stringliteral}{"{}Велоспорт шоссейный"{}},}
+\DoxyCodeLine{00100         \textcolor{stringliteral}{"{}Велоспорт трековый"{}},}
+\DoxyCodeLine{00101         \textcolor{stringliteral}{"{}Маунтинбайк"{}},}
+\DoxyCodeLine{00102         \textcolor{stringliteral}{"{}БМХ"{}},}
+\DoxyCodeLine{00103         \textcolor{stringliteral}{"{}Гребля академическая"{}},}
+\DoxyCodeLine{00104         \textcolor{stringliteral}{"{}Гребля на байдарках и каноэ"{}},}
+\DoxyCodeLine{00105         \textcolor{stringliteral}{"{}Гребной слалом"{}},}
+\DoxyCodeLine{00106         \textcolor{stringliteral}{"{}Парусный спорт"{}},}
+\DoxyCodeLine{00107         \textcolor{stringliteral}{"{}Конный спорт"{}},}
+\DoxyCodeLine{00108         \textcolor{stringliteral}{"{}Триатлон"{}},}
+\DoxyCodeLine{00109         \textcolor{stringliteral}{"{}Современное пятиборье"{}},}
+\DoxyCodeLine{00110         \textcolor{stringliteral}{"{}Прыжки в воду"{}},}
+\DoxyCodeLine{00111         \textcolor{stringliteral}{"{}Синхронное плавание"{}},}
+\DoxyCodeLine{00112         \textcolor{stringliteral}{"{}Водные лыжи"{}},}
+\DoxyCodeLine{00113         \textcolor{stringliteral}{"{}Скейтбординг"{}},}
+\DoxyCodeLine{00114         \textcolor{stringliteral}{"{}Сёрфинг"{}},}
+\DoxyCodeLine{00115         \textcolor{stringliteral}{"{}Спортивное скалолазание"{}},}
+\DoxyCodeLine{00116         \textcolor{stringliteral}{"{}Лыжные гонки"{}},}
+\DoxyCodeLine{00117         \textcolor{stringliteral}{"{}Биатлон"{}},}
+\DoxyCodeLine{00118         \textcolor{stringliteral}{"{}Прыжки с трамплина"{}},}
+\DoxyCodeLine{00119         \textcolor{stringliteral}{"{}Фристайл"{}},}
+\DoxyCodeLine{00120         \textcolor{stringliteral}{"{}Сноуборд"{}},}
+\DoxyCodeLine{00121         \textcolor{stringliteral}{"{}Фигурное катание"{}},}
+\DoxyCodeLine{00122         \textcolor{stringliteral}{"{}Шорт-\/трек"{}}}
+\DoxyCodeLine{00123     \};}
+\DoxyCodeLine{00124 }
+\DoxyCodeLine{00125     \textcolor{keywordflow}{for} (\textcolor{keywordtype}{int} i = 1; i <= 20; i++)}
+\DoxyCodeLine{00126     \{}
+\DoxyCodeLine{00127         std::string file = \textcolor{stringliteral}{"{}./database/db"{}} + std::to\_string(i) + \textcolor{stringliteral}{"{}.csv"{}};}
+\DoxyCodeLine{00128         std::cout << file << std::endl;}
+\DoxyCodeLine{00129         std::ofstream db;}
+\DoxyCodeLine{00130         db.open(file);}
+\DoxyCodeLine{00131         }
+\DoxyCodeLine{00132         \textcolor{keywordflow}{if}(db.is\_open())}
+\DoxyCodeLine{00133         \{}
+\DoxyCodeLine{00134             \textcolor{keywordflow}{for}(\textcolor{keywordtype}{int} j = 0; j < i*100; j++)}
+\DoxyCodeLine{00135             \{}
+\DoxyCodeLine{00136                 \textcolor{keywordtype}{int} name\_id = rand\_int(0, 55);}
+\DoxyCodeLine{00137                 \textcolor{keywordtype}{int} age = rand\_int(16, 30);}
+\DoxyCodeLine{00138                 \textcolor{keywordtype}{int} height = rand\_int(150, 210);}
+\DoxyCodeLine{00139                 \textcolor{keywordtype}{int} weight = rand\_int(height-\/120, height-\/80);}
+\DoxyCodeLine{00140                 \textcolor{keywordtype}{int} sport\_id = rand\_int(0, 50);}
+\DoxyCodeLine{00141                 \mbox{\hyperlink{classathlete__obg}{athlete\_obg}} athl(names[name\_id], age, height, weight, sports[sport\_id]);}
+\DoxyCodeLine{00142                 }
+\DoxyCodeLine{00143                 db << athl << std::endl;}
+\DoxyCodeLine{00144             \}}
+\DoxyCodeLine{00145         \} \textcolor{keywordflow}{else} std::cout << \textcolor{stringliteral}{"{}Файл "{}} << file << \textcolor{stringliteral}{"{} не открылся"{}} << std::endl; }
+\DoxyCodeLine{00146     \}}
+\DoxyCodeLine{00147 }
+\DoxyCodeLine{00148 }
+\DoxyCodeLine{00149     exit(0);}
+\DoxyCodeLine{00150     \textcolor{keywordflow}{return} 0;}
+\DoxyCodeLine{00151 \} }
+
+\end{DoxyCode}

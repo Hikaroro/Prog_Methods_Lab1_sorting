@@ -1,0 +1,134 @@
+\hypertarget{athlete__obg_8cpp_source}{}\doxysection{athlete\+\_\+obg.\+cpp}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001 \textcolor{preprocessor}{\#include "{}athlete\_obg.h"{}}}
+\DoxyCodeLine{00002 }
+\DoxyCodeLine{00003 \textcolor{comment}{//athlete\_obg::athlete\_obg() : name("{}"{}), age(0), height(0), weight(0), sport\_type("{}"{}) \{\}}}
+\DoxyCodeLine{00004 }
+\DoxyCodeLine{\Hypertarget{athlete__obg_8cpp_source_l00005}\mbox{\hyperlink{classathlete__obg_a993592274e671c97a561aa93713e500b}{00005}} \mbox{\hyperlink{classathlete__obg_aa89f8126f2292b73a6e67cfd8f05cb0a}{athlete\_obg::athlete\_obg}}(std::string name, \textcolor{keywordtype}{int} age, \textcolor{keywordtype}{int} height, \textcolor{keywordtype}{int} weight, std::string sport\_type) : }
+\DoxyCodeLine{00006     name(name), age(age), height(height), weight(weight), sport\_type(sport\_type) \{ \}}
+\DoxyCodeLine{00007 }
+\DoxyCodeLine{00008 \textcolor{comment}{//-\/-\/-\/get-\/-\/-\/}}
+\DoxyCodeLine{\Hypertarget{athlete__obg_8cpp_source_l00009}\mbox{\hyperlink{classathlete__obg_ad7cf588b73e7dbd02b8628b6c77f8759}{00009}} std::string \mbox{\hyperlink{classathlete__obg_ad7cf588b73e7dbd02b8628b6c77f8759}{athlete\_obg::getName}}()\textcolor{keyword}{ const}}
+\DoxyCodeLine{00010 \textcolor{keyword}{}\{}
+\DoxyCodeLine{00011     \textcolor{keywordflow}{return} name;}
+\DoxyCodeLine{00012 \}}
+\DoxyCodeLine{00013 }
+\DoxyCodeLine{\Hypertarget{athlete__obg_8cpp_source_l00014}\mbox{\hyperlink{classathlete__obg_a7b145f1aa41c1a0737f4becd46d60fa5}{00014}} \textcolor{keywordtype}{int} \mbox{\hyperlink{classathlete__obg_a7b145f1aa41c1a0737f4becd46d60fa5}{athlete\_obg::getAge}}()\textcolor{keyword}{ const}}
+\DoxyCodeLine{00015 \textcolor{keyword}{}\{}
+\DoxyCodeLine{00016     \textcolor{keywordflow}{return} age;}
+\DoxyCodeLine{00017 \}}
+\DoxyCodeLine{00018 }
+\DoxyCodeLine{\Hypertarget{athlete__obg_8cpp_source_l00019}\mbox{\hyperlink{classathlete__obg_af2ee8f94ecd9f6f53813bf0c52d0f3bc}{00019}} \textcolor{keywordtype}{int} \mbox{\hyperlink{classathlete__obg_af2ee8f94ecd9f6f53813bf0c52d0f3bc}{athlete\_obg::getHeight}}()\textcolor{keyword}{ const}}
+\DoxyCodeLine{00020 \textcolor{keyword}{}\{}
+\DoxyCodeLine{00021     \textcolor{keywordflow}{return} height;}
+\DoxyCodeLine{00022 \}}
+\DoxyCodeLine{00023 }
+\DoxyCodeLine{\Hypertarget{athlete__obg_8cpp_source_l00024}\mbox{\hyperlink{classathlete__obg_af6c4e002c8dd3088b95f03de0a91ef62}{00024}} \textcolor{keywordtype}{int} \mbox{\hyperlink{classathlete__obg_af6c4e002c8dd3088b95f03de0a91ef62}{athlete\_obg::getWeight}}()\textcolor{keyword}{ const}}
+\DoxyCodeLine{00025 \textcolor{keyword}{}\{}
+\DoxyCodeLine{00026     \textcolor{keywordflow}{return} weight;}
+\DoxyCodeLine{00027 \}}
+\DoxyCodeLine{00028 }
+\DoxyCodeLine{\Hypertarget{athlete__obg_8cpp_source_l00029}\mbox{\hyperlink{classathlete__obg_afe7e85015db2098acf05ba03aaa04c64}{00029}} std::string \mbox{\hyperlink{classathlete__obg_afe7e85015db2098acf05ba03aaa04c64}{athlete\_obg::getSportType}}()\textcolor{keyword}{ const}}
+\DoxyCodeLine{00030 \textcolor{keyword}{}\{}
+\DoxyCodeLine{00031     \textcolor{keywordflow}{return} sport\_type;}
+\DoxyCodeLine{00032 \}}
+\DoxyCodeLine{00033 }
+\DoxyCodeLine{00034 \textcolor{comment}{//-\/-\/-\/set-\/-\/}}
+\DoxyCodeLine{\Hypertarget{athlete__obg_8cpp_source_l00035}\mbox{\hyperlink{classathlete__obg_acdeab8edd5a3d7ed336ac2ed5359112c}{00035}} \textcolor{keywordtype}{void} \mbox{\hyperlink{classathlete__obg_acdeab8edd5a3d7ed336ac2ed5359112c}{athlete\_obg::setName}}(\textcolor{keyword}{const} std::string\& newName)}
+\DoxyCodeLine{00036 \{}
+\DoxyCodeLine{00037     name = newName;}
+\DoxyCodeLine{00038 \}}
+\DoxyCodeLine{00039 }
+\DoxyCodeLine{\Hypertarget{athlete__obg_8cpp_source_l00040}\mbox{\hyperlink{classathlete__obg_adf237bd7a103b0fe444b7b48e6c86ace}{00040}} \textcolor{keywordtype}{void} \mbox{\hyperlink{classathlete__obg_adf237bd7a103b0fe444b7b48e6c86ace}{athlete\_obg::setAge}}(\textcolor{keywordtype}{int} newAge)}
+\DoxyCodeLine{00041 \{}
+\DoxyCodeLine{00042     age = newAge;}
+\DoxyCodeLine{00043 \}}
+\DoxyCodeLine{00044 }
+\DoxyCodeLine{\Hypertarget{athlete__obg_8cpp_source_l00045}\mbox{\hyperlink{classathlete__obg_a286a1a6b7ad5e38f3d3937edf23355d3}{00045}} \textcolor{keywordtype}{void} \mbox{\hyperlink{classathlete__obg_a286a1a6b7ad5e38f3d3937edf23355d3}{athlete\_obg::setHeight}}(\textcolor{keywordtype}{int} newHeight)}
+\DoxyCodeLine{00046 \{}
+\DoxyCodeLine{00047     height = newHeight;}
+\DoxyCodeLine{00048 \}}
+\DoxyCodeLine{00049 }
+\DoxyCodeLine{\Hypertarget{athlete__obg_8cpp_source_l00050}\mbox{\hyperlink{classathlete__obg_ad74a87ae5f7cd4d76dc5856ac59fea04}{00050}} \textcolor{keywordtype}{void} \mbox{\hyperlink{classathlete__obg_ad74a87ae5f7cd4d76dc5856ac59fea04}{athlete\_obg::setWeight}}(\textcolor{keywordtype}{int} newWeight)}
+\DoxyCodeLine{00051 \{}
+\DoxyCodeLine{00052     weight = newWeight;}
+\DoxyCodeLine{00053 \}}
+\DoxyCodeLine{00054     }
+\DoxyCodeLine{\Hypertarget{athlete__obg_8cpp_source_l00055}\mbox{\hyperlink{classathlete__obg_a290055ee928788c76519748d8f5d84e6}{00055}} \textcolor{keywordtype}{void} \mbox{\hyperlink{classathlete__obg_a290055ee928788c76519748d8f5d84e6}{athlete\_obg::setSportType}}(\textcolor{keyword}{const} std::string\& newSportType)}
+\DoxyCodeLine{00056 \{}
+\DoxyCodeLine{00057     sport\_type = newSportType;}
+\DoxyCodeLine{00058 \}}
+\DoxyCodeLine{00059 }
+\DoxyCodeLine{\Hypertarget{athlete__obg_8cpp_source_l00060}\mbox{\hyperlink{classathlete__obg_a3417f1b981400ab57e89e5a1f9eaf365}{00060}} \textcolor{keywordtype}{bool} \mbox{\hyperlink{classathlete__obg_a3417f1b981400ab57e89e5a1f9eaf365}{athlete\_obg::operator==}}(\textcolor{keyword}{const} \mbox{\hyperlink{classathlete__obg}{athlete\_obg}}\& athlete)\textcolor{keyword}{ const}}
+\DoxyCodeLine{00061 \textcolor{keyword}{}\{}
+\DoxyCodeLine{00062     \textcolor{keywordflow}{if} (sport\_type != athlete.sport\_type) \textcolor{keywordflow}{return} \textcolor{keyword}{false};}
+\DoxyCodeLine{00063     \textcolor{keywordflow}{else} \textcolor{keywordflow}{if} (name != athlete.name) \textcolor{keywordflow}{return} \textcolor{keyword}{false};}
+\DoxyCodeLine{00064     \textcolor{keywordflow}{else} \textcolor{keywordflow}{if} (age != athlete.age) \textcolor{keywordflow}{return} \textcolor{keyword}{false};}
+\DoxyCodeLine{00065     \textcolor{keywordflow}{else} \textcolor{keywordflow}{return} \textcolor{keyword}{true};}
+\DoxyCodeLine{00066 \}}
+\DoxyCodeLine{00067 }
+\DoxyCodeLine{\Hypertarget{athlete__obg_8cpp_source_l00068}\mbox{\hyperlink{classathlete__obg_a9ee4e338f8f01ab27708af1458e0d4a4}{00068}} \textcolor{keywordtype}{bool} \mbox{\hyperlink{classathlete__obg_a9ee4e338f8f01ab27708af1458e0d4a4}{athlete\_obg::operator!=}}(\textcolor{keyword}{const} \mbox{\hyperlink{classathlete__obg}{athlete\_obg}}\& athlete)\textcolor{keyword}{ const}}
+\DoxyCodeLine{00069 \textcolor{keyword}{}\{}
+\DoxyCodeLine{00070     \textcolor{keywordflow}{return} !(*\textcolor{keyword}{this} == athlete);}
+\DoxyCodeLine{00071 \}}
+\DoxyCodeLine{00072 }
+\DoxyCodeLine{\Hypertarget{athlete__obg_8cpp_source_l00073}\mbox{\hyperlink{classathlete__obg_aca74b37369ff4c0b049677accde03077}{00073}} \textcolor{keywordtype}{bool} \mbox{\hyperlink{classathlete__obg_aca74b37369ff4c0b049677accde03077}{athlete\_obg::operator<}}(\textcolor{keyword}{const} \mbox{\hyperlink{classathlete__obg}{athlete\_obg}}\& athlete)\textcolor{keyword}{ const}}
+\DoxyCodeLine{00074 \textcolor{keyword}{}\{}
+\DoxyCodeLine{00075     \textcolor{keywordflow}{if} (sport\_type < athlete.sport\_type) \textcolor{keywordflow}{return} \textcolor{keyword}{true};}
+\DoxyCodeLine{00076     \textcolor{keywordflow}{if} (sport\_type != athlete.sport\_type) \textcolor{keywordflow}{return} \textcolor{keyword}{false};}
+\DoxyCodeLine{00077     \textcolor{keywordflow}{if} (name < athlete.name) \textcolor{keywordflow}{return} \textcolor{keyword}{true};}
+\DoxyCodeLine{00078     \textcolor{keywordflow}{if} (name != athlete.name) \textcolor{keywordflow}{return} \textcolor{keyword}{false};}
+\DoxyCodeLine{00079     \textcolor{keywordflow}{if} (age < athlete.age) \textcolor{keywordflow}{return} \textcolor{keyword}{true};}
+\DoxyCodeLine{00080     \textcolor{keywordflow}{return} \textcolor{keyword}{false};}
+\DoxyCodeLine{00081     }
+\DoxyCodeLine{00082 \}}
+\DoxyCodeLine{00083 }
+\DoxyCodeLine{\Hypertarget{athlete__obg_8cpp_source_l00084}\mbox{\hyperlink{classathlete__obg_ac5fd019f90d79592d2f469d464946694}{00084}} \textcolor{keywordtype}{bool} \mbox{\hyperlink{classathlete__obg_ac5fd019f90d79592d2f469d464946694}{athlete\_obg::operator<=}}(\textcolor{keyword}{const} \mbox{\hyperlink{classathlete__obg}{athlete\_obg}}\& athlete)\textcolor{keyword}{ const}}
+\DoxyCodeLine{00085 \textcolor{keyword}{}\{}
+\DoxyCodeLine{00086     \textcolor{keywordflow}{return} !(*\textcolor{keyword}{this} > athlete);}
+\DoxyCodeLine{00087 \}}
+\DoxyCodeLine{00088 }
+\DoxyCodeLine{\Hypertarget{athlete__obg_8cpp_source_l00089}\mbox{\hyperlink{classathlete__obg_aa3ad5ae25fec9f119e30cefad3c15000}{00089}} \textcolor{keywordtype}{bool} \mbox{\hyperlink{classathlete__obg_aa3ad5ae25fec9f119e30cefad3c15000}{athlete\_obg::operator>}}(\textcolor{keyword}{const} \mbox{\hyperlink{classathlete__obg}{athlete\_obg}}\& athlete)\textcolor{keyword}{ const}}
+\DoxyCodeLine{00090 \textcolor{keyword}{}\{}
+\DoxyCodeLine{00091     \textcolor{keywordflow}{if} (sport\_type > athlete.sport\_type) \textcolor{keywordflow}{return} \textcolor{keyword}{true};}
+\DoxyCodeLine{00092     \textcolor{keywordflow}{if} (sport\_type != athlete.sport\_type) \textcolor{keywordflow}{return} \textcolor{keyword}{false};}
+\DoxyCodeLine{00093     \textcolor{keywordflow}{if} (name > athlete.name) \textcolor{keywordflow}{return} \textcolor{keyword}{true};}
+\DoxyCodeLine{00094     \textcolor{keywordflow}{if} (name != athlete.name) \textcolor{keywordflow}{return} \textcolor{keyword}{false};}
+\DoxyCodeLine{00095     \textcolor{keywordflow}{if} (age > athlete.age) \textcolor{keywordflow}{return} \textcolor{keyword}{true};}
+\DoxyCodeLine{00096     \textcolor{keywordflow}{return} \textcolor{keyword}{false};}
+\DoxyCodeLine{00097 \}}
+\DoxyCodeLine{00098 }
+\DoxyCodeLine{\Hypertarget{athlete__obg_8cpp_source_l00099}\mbox{\hyperlink{classathlete__obg_a344ce5b3d84d4560341094bf2aa97e2f}{00099}} \textcolor{keywordtype}{bool} \mbox{\hyperlink{classathlete__obg_a344ce5b3d84d4560341094bf2aa97e2f}{athlete\_obg::operator>=}}(\textcolor{keyword}{const} \mbox{\hyperlink{classathlete__obg}{athlete\_obg}}\& athlete)\textcolor{keyword}{ const}}
+\DoxyCodeLine{00100 \textcolor{keyword}{}\{}
+\DoxyCodeLine{00101     \textcolor{keywordflow}{return} !(*\textcolor{keyword}{this} < athlete);}
+\DoxyCodeLine{00102 \}}
+\DoxyCodeLine{00103 }
+\DoxyCodeLine{00104 std::ostream\& operator<<(std::ostream\& stream, \textcolor{keyword}{const} \mbox{\hyperlink{classathlete__obg}{athlete\_obg}}\& athlete)}
+\DoxyCodeLine{00105 \{}
+\DoxyCodeLine{00106     stream << athlete.\mbox{\hyperlink{classathlete__obg_ad7cf588b73e7dbd02b8628b6c77f8759}{getName}}() << \textcolor{charliteral}{';'};}
+\DoxyCodeLine{00107     stream << athlete.\mbox{\hyperlink{classathlete__obg_a7b145f1aa41c1a0737f4becd46d60fa5}{getAge}}() << \textcolor{charliteral}{';'};}
+\DoxyCodeLine{00108     stream << athlete.\mbox{\hyperlink{classathlete__obg_af2ee8f94ecd9f6f53813bf0c52d0f3bc}{getHeight}}() << \textcolor{charliteral}{';'};}
+\DoxyCodeLine{00109     stream << athlete.\mbox{\hyperlink{classathlete__obg_af6c4e002c8dd3088b95f03de0a91ef62}{getWeight}}() << \textcolor{charliteral}{';'};}
+\DoxyCodeLine{00110     stream << athlete.\mbox{\hyperlink{classathlete__obg_afe7e85015db2098acf05ba03aaa04c64}{getSportType}}() << \textcolor{charliteral}{';'};}
+\DoxyCodeLine{00111     \textcolor{keywordflow}{return} stream;}
+\DoxyCodeLine{00112 \}}
+\DoxyCodeLine{00113 }
+\DoxyCodeLine{00114 std::istream\& operator>>(std::istream\& stream, \mbox{\hyperlink{classathlete__obg}{athlete\_obg}}\& athlete)}
+\DoxyCodeLine{00115 \{}
+\DoxyCodeLine{00116     std::string input;}
+\DoxyCodeLine{00117     std::getline(stream, input, \textcolor{charliteral}{';'});}
+\DoxyCodeLine{00118     athlete.\mbox{\hyperlink{classathlete__obg_acdeab8edd5a3d7ed336ac2ed5359112c}{setName}}(input);}
+\DoxyCodeLine{00119     std::getline(stream, input, \textcolor{charliteral}{';'});}
+\DoxyCodeLine{00120     athlete.\mbox{\hyperlink{classathlete__obg_adf237bd7a103b0fe444b7b48e6c86ace}{setAge}}(stoi(input));}
+\DoxyCodeLine{00121     std::getline(stream, input, \textcolor{charliteral}{';'});}
+\DoxyCodeLine{00122     athlete.\mbox{\hyperlink{classathlete__obg_a286a1a6b7ad5e38f3d3937edf23355d3}{setHeight}}(stoi(input));}
+\DoxyCodeLine{00123     std::getline(stream, input, \textcolor{charliteral}{';'});}
+\DoxyCodeLine{00124     athlete.\mbox{\hyperlink{classathlete__obg_ad74a87ae5f7cd4d76dc5856ac59fea04}{setWeight}}(stoi(input));}
+\DoxyCodeLine{00125     std::getline(stream, input, \textcolor{charliteral}{';'});}
+\DoxyCodeLine{00126     athlete.\mbox{\hyperlink{classathlete__obg_a290055ee928788c76519748d8f5d84e6}{setSportType}}(input);}
+\DoxyCodeLine{00127     std::getline(stream, input, \textcolor{charliteral}{'\(\backslash\)n'});}
+\DoxyCodeLine{00128     \textcolor{keywordflow}{return} stream;}
+\DoxyCodeLine{00129 \}}
+
+\end{DoxyCode}

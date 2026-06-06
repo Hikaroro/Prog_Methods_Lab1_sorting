@@ -1,0 +1,194 @@
+\hypertarget{main_8cpp_source}{}\doxysection{main.\+cpp}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001 }
+\DoxyCodeLine{00009 \textcolor{preprocessor}{\#include "{}athlete\_obg.h"{}}}
+\DoxyCodeLine{00010 \textcolor{preprocessor}{\#include <fstream>}}
+\DoxyCodeLine{00011 \textcolor{preprocessor}{\#include <algorithm>}}
+\DoxyCodeLine{00012 \textcolor{preprocessor}{\#include <chrono>}}
+\DoxyCodeLine{00013 }
+\DoxyCodeLine{\Hypertarget{main_8cpp_source_l00019}\mbox{\hyperlink{main_8cpp_ab2871c6e58c404a7e8bc55dd148e47a3}{00019}} \textcolor{keywordtype}{void} \mbox{\hyperlink{main_8cpp_ab2871c6e58c404a7e8bc55dd148e47a3}{compcout}} (\mbox{\hyperlink{classathlete__obg}{athlete\_obg}}\& athl1, \mbox{\hyperlink{classathlete__obg}{athlete\_obg}}\& athl2)}
+\DoxyCodeLine{00020 \{}
+\DoxyCodeLine{00021     std::cout << \textcolor{stringliteral}{"{}== "{}} << (athl1 == athl2) << std::endl;}
+\DoxyCodeLine{00022     std::cout << \textcolor{stringliteral}{"{}!= "{}} << (athl1 != athl2) << std::endl;}
+\DoxyCodeLine{00023     std::cout << \textcolor{stringliteral}{"{} < "{}} << (athl1 < athl2) << std::endl;}
+\DoxyCodeLine{00024     std::cout << \textcolor{stringliteral}{"{}<= "{}} << (athl1 <= athl2) << std::endl;}
+\DoxyCodeLine{00025     std::cout << \textcolor{stringliteral}{"{} > "{}} << (athl1 > athl2) << std::endl;}
+\DoxyCodeLine{00026     std::cout << \textcolor{stringliteral}{"{}>= "{}} << (athl1 >= athl2) << std::endl;}
+\DoxyCodeLine{00027 \}}
+\DoxyCodeLine{00028 }
+\DoxyCodeLine{\Hypertarget{main_8cpp_source_l00038}\mbox{\hyperlink{main_8cpp_a226054f51cc5f3d267b52691e035a4ec}{00038}} \textcolor{keyword}{template}<\textcolor{keyword}{class} T> \textcolor{keywordtype}{void} \mbox{\hyperlink{main_8cpp_a226054f51cc5f3d267b52691e035a4ec}{insert\_sort}}(T a[], \textcolor{keywordtype}{long} size)}
+\DoxyCodeLine{00039 \{}
+\DoxyCodeLine{00040     T x;}
+\DoxyCodeLine{00041     \textcolor{keywordtype}{long} i, j;}
+\DoxyCodeLine{00042 }
+\DoxyCodeLine{00043     \textcolor{keywordflow}{for}(i = 1; i < size; i++)}
+\DoxyCodeLine{00044     \{}
+\DoxyCodeLine{00045         x = a[i];}
+\DoxyCodeLine{00046         \textcolor{keywordflow}{for}(j = i-\/1; j>=0 \&\& a[j]>x; j-\/-\/)}
+\DoxyCodeLine{00047         \{}
+\DoxyCodeLine{00048             a[j+1]=a[j];}
+\DoxyCodeLine{00049         \}}
+\DoxyCodeLine{00050         a[j+1] = x;}
+\DoxyCodeLine{00051     \}}
+\DoxyCodeLine{00052 \}}
+\DoxyCodeLine{00053 }
+\DoxyCodeLine{\Hypertarget{main_8cpp_source_l00062}\mbox{\hyperlink{main_8cpp_a33e3cd96fc151d23edace44b26cba534}{00062}} \textcolor{keyword}{template}<\textcolor{keyword}{class} T> \textcolor{keywordtype}{void} \mbox{\hyperlink{main_8cpp_a33e3cd96fc151d23edace44b26cba534}{down\_heap}}(T a[], \textcolor{keywordtype}{long} k, \textcolor{keywordtype}{long} n)}
+\DoxyCodeLine{00063 \{}
+\DoxyCodeLine{00064     T new\_elem;}
+\DoxyCodeLine{00065     \textcolor{keywordtype}{long} child;}
+\DoxyCodeLine{00066     new\_elem = a[k];}
+\DoxyCodeLine{00067 }
+\DoxyCodeLine{00068     \textcolor{keywordflow}{while} (2*k+1 <= n)}
+\DoxyCodeLine{00069     \{}
+\DoxyCodeLine{00070         child = 2 * k + 1;}
+\DoxyCodeLine{00071         \textcolor{keywordflow}{if} ( (child+1) <= n \&\& a[child] < a[child + 1])}
+\DoxyCodeLine{00072             child++;}
+\DoxyCodeLine{00073         \textcolor{keywordflow}{if} (new\_elem >= a[child])}
+\DoxyCodeLine{00074             \textcolor{keywordflow}{break};}
+\DoxyCodeLine{00075         a[k] = a[child];}
+\DoxyCodeLine{00076         k = child;}
+\DoxyCodeLine{00077     \}}
+\DoxyCodeLine{00078     a[k] = new\_elem;}
+\DoxyCodeLine{00079 \}}
+\DoxyCodeLine{00080 }
+\DoxyCodeLine{\Hypertarget{main_8cpp_source_l00089}\mbox{\hyperlink{main_8cpp_a7bc0cfb88eeeb3f9768631f8e625c4f7}{00089}} \textcolor{keyword}{template}<\textcolor{keyword}{class} T> \textcolor{keywordtype}{void} \mbox{\hyperlink{main_8cpp_a7bc0cfb88eeeb3f9768631f8e625c4f7}{heap\_sort}}(T a[], \textcolor{keywordtype}{long} size)}
+\DoxyCodeLine{00090 \{}
+\DoxyCodeLine{00091     \textcolor{keywordtype}{long} i;}
+\DoxyCodeLine{00092     T temp;}
+\DoxyCodeLine{00093 }
+\DoxyCodeLine{00094     \textcolor{comment}{// Построение пирамиды}}
+\DoxyCodeLine{00095     \textcolor{keywordflow}{for} (i = size / 2 -\/ 1; i >= 0; i-\/-\/)}
+\DoxyCodeLine{00096         \mbox{\hyperlink{main_8cpp_a33e3cd96fc151d23edace44b26cba534}{down\_heap}}(a, i, size -\/ 1);}
+\DoxyCodeLine{00097 }
+\DoxyCodeLine{00098     \textcolor{comment}{// Сортировка}}
+\DoxyCodeLine{00099     \textcolor{keywordflow}{for} (i = size -\/ 1; i > 0; i-\/-\/)}
+\DoxyCodeLine{00100     \{}
+\DoxyCodeLine{00101         std::swap(a[i], a[0]);}
+\DoxyCodeLine{00102         \mbox{\hyperlink{main_8cpp_a33e3cd96fc151d23edace44b26cba534}{down\_heap}}(a, 0, i-\/1);}
+\DoxyCodeLine{00103     \}}
+\DoxyCodeLine{00104 \}}
+\DoxyCodeLine{00105 }
+\DoxyCodeLine{\Hypertarget{main_8cpp_source_l00115}\mbox{\hyperlink{main_8cpp_a8dda06be37523964b9295a57cf087074}{00115}} \textcolor{keyword}{template}<\textcolor{keyword}{class} T> \textcolor{keywordtype}{void} \mbox{\hyperlink{main_8cpp_a8dda06be37523964b9295a57cf087074}{quick\_sort}}(T a[], \textcolor{keywordtype}{long} N)}
+\DoxyCodeLine{00116 \{}
+\DoxyCodeLine{00117     \textcolor{keywordtype}{long} i = 0, j = N-\/1;}
+\DoxyCodeLine{00118     T p = a[N/2];}
+\DoxyCodeLine{00119 }
+\DoxyCodeLine{00120     \textcolor{keywordflow}{do}}
+\DoxyCodeLine{00121     \{}
+\DoxyCodeLine{00122         \textcolor{keywordflow}{while}(a[i] < p) i++;}
+\DoxyCodeLine{00123         \textcolor{keywordflow}{while}(a[j] > p) j-\/-\/;}
+\DoxyCodeLine{00124 }
+\DoxyCodeLine{00125         \textcolor{keywordflow}{if} (i <= j)}
+\DoxyCodeLine{00126         \{}
+\DoxyCodeLine{00127             std::swap(a[i], a[j]);}
+\DoxyCodeLine{00128             i++; j-\/-\/;}
+\DoxyCodeLine{00129         \}}
+\DoxyCodeLine{00130     \} \textcolor{keywordflow}{while} (i <= j);}
+\DoxyCodeLine{00131 }
+\DoxyCodeLine{00132     \textcolor{keywordflow}{if}(j > 0) \mbox{\hyperlink{main_8cpp_a8dda06be37523964b9295a57cf087074}{quick\_sort}}(a, j+1);}
+\DoxyCodeLine{00133     \textcolor{keywordflow}{if}(N > i) \mbox{\hyperlink{main_8cpp_a8dda06be37523964b9295a57cf087074}{quick\_sort}}(\&a[i], N-\/i);}
+\DoxyCodeLine{00134 \}}
+\DoxyCodeLine{00135 }
+\DoxyCodeLine{\Hypertarget{main_8cpp_source_l00143}\mbox{\hyperlink{main_8cpp_a5852bb4bc12eb50375fdba90e3c08177}{00143}} \textcolor{keyword}{template}<\textcolor{keyword}{class} T> \textcolor{keywordtype}{bool} \mbox{\hyperlink{main_8cpp_a5852bb4bc12eb50375fdba90e3c08177}{is\_sorted}}(T a[], \textcolor{keywordtype}{long} size)}
+\DoxyCodeLine{00144 \{}
+\DoxyCodeLine{00145     \textcolor{keywordflow}{for}(\textcolor{keywordtype}{int} i = 0; i < size-\/1; i++)}
+\DoxyCodeLine{00146     \{}
+\DoxyCodeLine{00147         \textcolor{keywordflow}{if}(a[i] > a[i+1]) \textcolor{keywordflow}{return} \textcolor{keyword}{false};}
+\DoxyCodeLine{00148     \}}
+\DoxyCodeLine{00149     \textcolor{keywordflow}{return} \textcolor{keyword}{true};}
+\DoxyCodeLine{00150 \}}
+\DoxyCodeLine{00151 }
+\DoxyCodeLine{\Hypertarget{main_8cpp_source_l00159}\mbox{\hyperlink{main_8cpp_ae66f6b31b5ad750f1fe042a706a4e3d4}{00159}} \textcolor{keywordtype}{int} \mbox{\hyperlink{main_8cpp_ae66f6b31b5ad750f1fe042a706a4e3d4}{main}}()}
+\DoxyCodeLine{00160 \{   }
+\DoxyCodeLine{00161     std::ifstream db;}
+\DoxyCodeLine{00162     std::ofstream sorted\_db;}
+\DoxyCodeLine{00163     std::ofstream time;}
+\DoxyCodeLine{00164 }
+\DoxyCodeLine{00165     std::chrono::time\_point<std::chrono::steady\_clock> start, end;}
+\DoxyCodeLine{00166     std::chrono::duration<double, std::milli> diff;}
+\DoxyCodeLine{00167 }
+\DoxyCodeLine{00168     time.open(\textcolor{stringliteral}{"{}time.csv"{}});}
+\DoxyCodeLine{00169     time << \textcolor{stringliteral}{"{}Insert;Heap;Quik;Std;"{}} << std::endl;}
+\DoxyCodeLine{00170 }
+\DoxyCodeLine{00171     \textcolor{keywordflow}{for}(\textcolor{keywordtype}{int} number = 1; number <= 20; number++)}
+\DoxyCodeLine{00172     \{}
+\DoxyCodeLine{00173         \textcolor{keywordtype}{size\_t} size = number*100;}
+\DoxyCodeLine{00174         db.open(\textcolor{stringliteral}{"{}./database/db"{}} + std::to\_string(number) + \textcolor{stringliteral}{"{}.csv"{}});}
+\DoxyCodeLine{00175     }
+\DoxyCodeLine{00176         \mbox{\hyperlink{classathlete__obg}{athlete\_obg}} *athletes = \textcolor{keyword}{new} \mbox{\hyperlink{classathlete__obg}{athlete\_obg}}[size];}
+\DoxyCodeLine{00177 }
+\DoxyCodeLine{00178         \textcolor{keywordflow}{for}(\textcolor{keywordtype}{int} i = 0; i < size; i++) db >> athletes[i];}
+\DoxyCodeLine{00179 }
+\DoxyCodeLine{00180         \textcolor{comment}{// Сортировка вставками}}
+\DoxyCodeLine{00181         sorted\_db.open(\textcolor{stringliteral}{"{}./sorted/insert\_sort/db\_sorted"{}} + std::to\_string(number) + \textcolor{stringliteral}{"{}.csv"{}});}
+\DoxyCodeLine{00182         }
+\DoxyCodeLine{00183         start = std::chrono::steady\_clock::now();}
+\DoxyCodeLine{00184         \mbox{\hyperlink{main_8cpp_a226054f51cc5f3d267b52691e035a4ec}{insert\_sort}}(athletes, size);}
+\DoxyCodeLine{00185         end = std::chrono::steady\_clock::now();}
+\DoxyCodeLine{00186         diff = end -\/ start;}
+\DoxyCodeLine{00187         time << diff.count() << \textcolor{charliteral}{';'};}
+\DoxyCodeLine{00188 }
+\DoxyCodeLine{00189         \textcolor{keywordflow}{for}(\textcolor{keywordtype}{int} i = 0; i < size; i++) sorted\_db << athletes[i] << std::endl;}
+\DoxyCodeLine{00190         sorted\_db.close();}
+\DoxyCodeLine{00191 }
+\DoxyCodeLine{00192         \textcolor{comment}{// Перезагрузка данных}}
+\DoxyCodeLine{00193         db.seekg(0);}
+\DoxyCodeLine{00194         \textcolor{keywordflow}{for}(\textcolor{keywordtype}{int} i = 0; i < size; i++) db >> athletes[i];}
+\DoxyCodeLine{00195         }
+\DoxyCodeLine{00196         \textcolor{comment}{// Пирамидальная сортировка}}
+\DoxyCodeLine{00197         sorted\_db.open(\textcolor{stringliteral}{"{}./sorted/heap\_sort/db\_sorted"{}} + std::to\_string(number) + \textcolor{stringliteral}{"{}.csv"{}});}
+\DoxyCodeLine{00198         }
+\DoxyCodeLine{00199         start = std::chrono::steady\_clock::now();}
+\DoxyCodeLine{00200         \mbox{\hyperlink{main_8cpp_a7bc0cfb88eeeb3f9768631f8e625c4f7}{heap\_sort}}(athletes, size);}
+\DoxyCodeLine{00201         end = std::chrono::steady\_clock::now();}
+\DoxyCodeLine{00202         diff = end -\/ start;}
+\DoxyCodeLine{00203         time << diff.count() << \textcolor{charliteral}{';'};}
+\DoxyCodeLine{00204         }
+\DoxyCodeLine{00205         \textcolor{keywordflow}{for}(\textcolor{keywordtype}{int} i = 0; i < size; i++) sorted\_db << athletes[i] << std::endl;}
+\DoxyCodeLine{00206         sorted\_db.close();}
+\DoxyCodeLine{00207 }
+\DoxyCodeLine{00208         \textcolor{comment}{// Перезагрузка данных}}
+\DoxyCodeLine{00209         db.seekg(0);}
+\DoxyCodeLine{00210         \textcolor{keywordflow}{for}(\textcolor{keywordtype}{int} i = 0; i < size; i++) db >> athletes[i];}
+\DoxyCodeLine{00211 }
+\DoxyCodeLine{00212         \textcolor{comment}{// Быстрая сортировка}}
+\DoxyCodeLine{00213         sorted\_db.open(\textcolor{stringliteral}{"{}./sorted/quick\_sort/db\_sorted"{}} + std::to\_string(number) + \textcolor{stringliteral}{"{}.csv"{}});}
+\DoxyCodeLine{00214         }
+\DoxyCodeLine{00215         start = std::chrono::steady\_clock::now();}
+\DoxyCodeLine{00216         \mbox{\hyperlink{main_8cpp_a8dda06be37523964b9295a57cf087074}{quick\_sort}}(athletes, size);}
+\DoxyCodeLine{00217         end = std::chrono::steady\_clock::now();}
+\DoxyCodeLine{00218         diff = end -\/ start;}
+\DoxyCodeLine{00219         time << diff.count() << \textcolor{charliteral}{';'};}
+\DoxyCodeLine{00220         }
+\DoxyCodeLine{00221         \textcolor{keywordflow}{for}(\textcolor{keywordtype}{int} i = 0; i < size; i++) sorted\_db << athletes[i] << std::endl;}
+\DoxyCodeLine{00222         sorted\_db.close();}
+\DoxyCodeLine{00223 }
+\DoxyCodeLine{00224         \textcolor{comment}{// Перезагрузка данных}}
+\DoxyCodeLine{00225         db.seekg(0);}
+\DoxyCodeLine{00226         \textcolor{keywordflow}{for}(\textcolor{keywordtype}{int} i = 0; i < size; i++) db >> athletes[i];}
+\DoxyCodeLine{00227 }
+\DoxyCodeLine{00228         \textcolor{comment}{// Стандартная сортировка}}
+\DoxyCodeLine{00229         sorted\_db.open(\textcolor{stringliteral}{"{}./sorted/std\_sort/db\_sorted"{}} + std::to\_string(number) + \textcolor{stringliteral}{"{}.csv"{}});}
+\DoxyCodeLine{00230         }
+\DoxyCodeLine{00231         start = std::chrono::steady\_clock::now();}
+\DoxyCodeLine{00232         std::sort(athletes, \&athletes[size]);}
+\DoxyCodeLine{00233         end = std::chrono::steady\_clock::now();}
+\DoxyCodeLine{00234         diff = end -\/ start;}
+\DoxyCodeLine{00235         }
+\DoxyCodeLine{00236         time << diff.count() << \textcolor{charliteral}{';'};}
+\DoxyCodeLine{00237         \textcolor{keywordflow}{for}(\textcolor{keywordtype}{int} i = 0; i < size; i++) sorted\_db << athletes[i] << std::endl;}
+\DoxyCodeLine{00238         sorted\_db.close();}
+\DoxyCodeLine{00239 }
+\DoxyCodeLine{00240         \textcolor{keyword}{delete}[] athletes;}
+\DoxyCodeLine{00241         athletes = \textcolor{keyword}{nullptr};}
+\DoxyCodeLine{00242         db.close();}
+\DoxyCodeLine{00243         sorted\_db.close();}
+\DoxyCodeLine{00244         time << std::endl;}
+\DoxyCodeLine{00245     \}}
+\DoxyCodeLine{00246 }
+\DoxyCodeLine{00247     time.close();}
+\DoxyCodeLine{00248     \textcolor{keywordflow}{return} 0;}
+\DoxyCodeLine{00249 \}}
+
+\end{DoxyCode}

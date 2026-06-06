@@ -1,0 +1,103 @@
+\begin{theindex}
+
+  \item {athlete\_obg}, \hyperpage{5}
+    \subitem {athlete\_obg}, \hyperpage{6}
+    \subitem {getAge}, \hyperpage{7}
+    \subitem {getHeight}, \hyperpage{7}
+    \subitem {getName}, \hyperpage{7}
+    \subitem {getSportType}, \hyperpage{7}
+    \subitem {getWeight}, \hyperpage{8}
+    \subitem {operator!=}, \hyperpage{8}
+    \subitem {operator$<$}, \hyperpage{8}
+    \subitem {operator$<$=}, \hyperpage{9}
+    \subitem {operator$>$}, \hyperpage{10}
+    \subitem {operator$>$=}, \hyperpage{10}
+    \subitem {operator==}, \hyperpage{9}
+    \subitem {setAge}, \hyperpage{10}
+    \subitem {setHeight}, \hyperpage{11}
+    \subitem {setName}, \hyperpage{11}
+    \subitem {setSportType}, \hyperpage{11}
+    \subitem {setWeight}, \hyperpage{13}
+
+  \indexspace
+
+  \item {compcout}
+    \subitem {main.cpp}, \hyperpage{16}
+
+  \indexspace
+
+  \item {down\_heap}
+    \subitem {main.cpp}, \hyperpage{16}
+
+  \indexspace
+
+  \item {getAge}
+    \subitem {athlete\_obg}, \hyperpage{7}
+  \item {getHeight}
+    \subitem {athlete\_obg}, \hyperpage{7}
+  \item {getName}
+    \subitem {athlete\_obg}, \hyperpage{7}
+  \item {getSportType}
+    \subitem {athlete\_obg}, \hyperpage{7}
+  \item {getWeight}
+    \subitem {athlete\_obg}, \hyperpage{8}
+
+  \indexspace
+
+  \item {heap\_sort}
+    \subitem {main.cpp}, \hyperpage{17}
+
+  \indexspace
+
+  \item {insert\_sort}
+    \subitem {main.cpp}, \hyperpage{17}
+  \item {is\_sorted}
+    \subitem {main.cpp}, \hyperpage{18}
+
+  \indexspace
+
+  \item {main}
+    \subitem {main.cpp}, \hyperpage{18}
+  \item {main.cpp}, \hyperpage{15}
+    \subitem {compcout}, \hyperpage{16}
+    \subitem {down\_heap}, \hyperpage{16}
+    \subitem {heap\_sort}, \hyperpage{17}
+    \subitem {insert\_sort}, \hyperpage{17}
+    \subitem {is\_sorted}, \hyperpage{18}
+    \subitem {main}, \hyperpage{18}
+    \subitem {quick\_sort}, \hyperpage{18}
+
+  \indexspace
+
+  \item {operator!=}
+    \subitem {athlete\_obg}, \hyperpage{8}
+  \item {operator$<$}
+    \subitem {athlete\_obg}, \hyperpage{8}
+  \item {operator$<$=}
+    \subitem {athlete\_obg}, \hyperpage{9}
+  \item {operator$>$}
+    \subitem {athlete\_obg}, \hyperpage{10}
+  \item {operator$>$=}
+    \subitem {athlete\_obg}, \hyperpage{10}
+  \item {operator==}
+    \subitem {athlete\_obg}, \hyperpage{9}
+
+  \indexspace
+
+  \item {quick\_sort}
+    \subitem {main.cpp}, \hyperpage{18}
+
+  \indexspace
+
+  \item {setAge}
+    \subitem {athlete\_obg}, \hyperpage{10}
+  \item {setHeight}
+    \subitem {athlete\_obg}, \hyperpage{11}
+  \item {setName}
+    \subitem {athlete\_obg}, \hyperpage{11}
+  \item {setSportType}
+    \subitem {athlete\_obg}, \hyperpage{11}
+  \item {setWeight}
+    \subitem {athlete\_obg}, \hyperpage{13}
+
+\end{theindex}
